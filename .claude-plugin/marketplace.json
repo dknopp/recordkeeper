@@ -1,0 +1,13 @@
+{
+  "name": "recordkeeper",
+  "owner": {
+    "name": "dknopp"
+  },
+  "plugins": [
+    {
+      "name": "recordkeeper",
+      "source": "./",
+      "description": "Work logs, meeting notes, action items and /ask on top of Basic Memory."
+    }
+  ]
+}
